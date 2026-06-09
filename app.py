@@ -84,4 +84,4 @@ elif page == "Dataset":
     st.dataframe(
         df.head(100),
         use_container_width=True
-    )echo data/*.csv > .gitignore
+    )
